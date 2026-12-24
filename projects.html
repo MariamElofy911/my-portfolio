@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mariam | Projects</title>
+<meta name="description" content="Web pages built by Mariam during her web programming course. Filter by HTML or CSS.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav>
+  <span class="logo">Mariam</span>
+  <button id="menu-btn" aria-label="Open menu">☰</button>
+  <div class="links" id="links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html" class="active">Projects</a>
+    <a href="project-detail.html">Café Page</a>
+    <a href="contact.html">Contact</a>
+    <button id="theme-btn" aria-label="Dark mode">🌙</button>
+  </div>
+</nav>
+
+<main>
+  <h1>My Projects</h1>
+  <div class="filters">
+    <button class="btn" data-filter="all">All</button>
+    <button class="btn" data-filter="html">HTML</button>
+    <button class="btn" data-filter="css">CSS</button>
+    <button class="btn" data-filter="flexbox">Flexbox</button>
+  </div>
+
+  <section class="grid">
+    <div class="card project" data-tags="html">
+      <h3>Visit Alexandria</h3>
+      <p>A tourism page using headings, lists, a table, links and an image.</p>
+    </div>
+    <div class="card project" data-tags="html css">
+      <h3>My Favorite Café</h3>
+      <p>A café page with a styled box, a menu table and external CSS.</p>
+      <a href="project-detail.html">Read more</a>
+    </div>
+    <div class="card project" data-tags="css flexbox">
+      <h3>Personal Website</h3>
+      <p>A page with a navigation bar, an introduction and hobby cards in one row.</p>
+    </div>
+  </section>
+</main>
+
+<footer><p>Created by Mariam | 2026</p></footer>
+<script src="js/main.js"></script>
+</body>
+</html>
