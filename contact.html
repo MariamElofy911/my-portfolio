@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mariam | Contact</title>
+<meta name="description" content="Send a message to Mariam using the contact form.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav>
+  <span class="logo">Mariam</span>
+  <button id="menu-btn" aria-label="Open menu">☰</button>
+  <div class="links" id="links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="project-detail.html">Café Page</a>
+    <a href="contact.html" class="active">Contact</a>
+    <button id="theme-btn" aria-label="Dark mode">🌙</button>
+  </div>
+</nav>
+
+<main>
+  <h1>Contact Me</h1>
+  <form id="contact-form" class="card" novalidate>
+    <label for="fname">Name</label>
+    <input type="text" id="fname">
+    <p class="error" id="err-name"></p>
+
+    <label for="femail">Email</label>
+    <input type="text" id="femail">
+    <p class="error" id="err-email"></p>
+
+    <label for="fmsg">Message</label>
+    <textarea id="fmsg" rows="5"></textarea>
+    <p class="error" id="err-msg"></p>
+
+    <button class="btn" type="submit">Send</button>
+    <p id="success"></p>
+  </form>
+</main>
+
+<footer><p>Created by Mariam | 2026</p></footer>
+<script src="js/main.js"></script>
+</body>
+</html>
